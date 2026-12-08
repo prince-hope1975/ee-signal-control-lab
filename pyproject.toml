@@ -1,0 +1,6 @@
+[project]
+name = "ee-signal-control-lab"
+version = "0.1.0"
+description = "RLC control analysis, FIR/FFT signal processing, and Kalman telemetry spoofing detection in Python and MATLAB."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
